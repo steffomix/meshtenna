@@ -12,7 +12,7 @@ Eine Mantelwellensperre reduziert die vertikale Steuwirkung und unwerwünschte A
 <a name="Meshtenna"></a>
 # Variationen 
 
-| Offen mit Lackdraht| Gedämpft mit isoliertem Klingeldraht und kurzem gegengewicht|
+| Offen mit Lackdraht| Gedämpft mit isolierten Klingeldraht und kurzen Gegengewicht|
 | --- | --- |
 | ![meshtenna](images/meshtenna.jpg) | ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
 
@@ -117,3 +117,5 @@ Praktische Konsequenz für den Antennenbau
 Das erklärt auch, warum in deiner Anleitung der Speisepunkt (Stromance-Maximum) und die geraden Strahlerelemente so wichtig für Gewinn/Abstrahlung sind, während die Spulen eher für Resonanz-/Impedanzanpassung (SWR) sorgen, aber selbst kaum Nutzsignal abstrahlen – und warum Feuchtigkeit gerade in den Spulen (hohe Spannung, hohe Feldkonzentration) die Verstimmung stärker beeinflusst als in den geraden, stromführenden Abschnitten.
 
 
+## Eine unendliche Geschichte mit Gemini
+[Hier nachzulesen](https://share.gemini.google/yeAgUepnFNww)
