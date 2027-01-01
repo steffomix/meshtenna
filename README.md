@@ -14,7 +14,7 @@ Eine Mantelwellensperre reduziert die vertikale Steuwirkung und unwerwünschte A
 
 | Offen mit Lackdraht| Gedämpft mit isolierten Klingeldraht und kurzen Gegengewicht|
 | --- | --- |
-| ![meshtenna](images/meshtenna.jpg) | ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
+| ![meshtenna](images/meshtenna.jpg) | Die Isolierung des Klingeldahtes bewirkt eine Verkürzung von 18mm gegenüber dem Lackdraht. <br /> ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
 
 
 
