@@ -6,8 +6,15 @@ Bauplan für kostengünstige High-Gain LoRa (Meshtastic, Meshcore) Antenne.
 
 Diese Antenne auf dem Bild - ja genau diese - versorgt meinen Meshcore Repeater. Mit durchschnittlich +4db Sendeleistung sehr Erfolgreich gegenüber der mitgelieferten Stummelantene vom Unit C6L.
 
+# Mantelwekkensperre
+Eine Mantelwellensperre reduziert die vertikale Steuwirkung und unwerwünschte Abtrahlungen des Gegengewichts und kann die Empfangs- und Sendeleistung deutlich verbessern. Es müssen keine speziellen Ferrite sein. Einfache Klappferrite tun ihren Dienst. Je größer desto besser, jeder durchlauf verdoppelt die Wirkung.
+
 <a name="Meshtenna"></a>
-![meshtenna](images/meshtenna.jpg)
+# Variationen 
+
+| Offen mit Lackdraht| Gedämpft mit isoliertem Klingeldraht und kurzem gegengewicht|
+| --- | --- |
+| ![meshtenna](images/meshtenna.jpg) | ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
 
 
 
@@ -26,6 +33,14 @@ Die Radiowelle bewegt sich durch die Antenne wie ein Regenwurm durch die Erde.
 In den Spulen schiebt sie sich zusammen und erzeugt eine hohe Spannung, die im Nahfeld bis 30cm deutlich gemessen werden kann. In den geraden einen hohen Strom der in der Ferne durch die abgestrahlte Sendeleistung gemessen wird.
 
 ![feinabstimmung](images/feinabstimmung.png)
+
+## Kalibrierung mit dem NanoVNA
+Die Antenne sollte bis auf die zu kürzenden Enden vollständig fertig gestellt sein und in einer Umgebung montiert sein, welche den finalen Auftellort möglichst nahe kommt.
+Das NanoVNA sollte direkt an die Antenne Angeschlossen werden. Ohne Kabel und ohne Mantelwellensperre.
+Wenndas NanoVNA direkt am Gerät kalibriert wurde sollte ein Electric Delay von -60 bis -90 Piko-Sekunden (1 - 1,5 cm) eingestellt werden, bis der Phasenwechsel mit dem niedrigsten SWR übereinstimmt.
+
+## Grundrauschen
+Eine gut eingestellt, empfangsstarke Antenne hat logischerweise auch ein hohes Grundrauschen. Daher kann gerade im Datenverkehr eine weniger gut abgestimmte Antenne manchmal besser Leistung erziehlen als eine die alles hört. Ein kurzes Kabel mit einer Mantewellensperre kann in stark belasteter Umgebung wahre Wunder wirken.
 
 ## Grobe Abstimmung durch abknippsen
 Durch das kürzen an einer Seite verschiebt sich der Speisepunkt in oder aus der Mitte, wodurch sich der Impedanz-Widerstand verändert. Die Antenne wird deshalb durch das kürzen an beiden Enden optimal eingestellt:
