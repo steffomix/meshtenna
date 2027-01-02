@@ -6,22 +6,20 @@ Bauplan für kostengünstige High-Gain LoRa (Meshtastic, Meshcore) Antenne.
 
 Diese Antenne auf dem Bild - ja genau diese - versorgt meinen Meshcore Repeater. Mit durchschnittlich +4db Sendeleistung sehr Erfolgreich gegenüber der mitgelieferten Stummelantene vom Unit C6L.
 
-# Mantelwekkensperre
-Eine Mantelwellensperre reduziert die vertikale Steuwirkung und unwerwünschte Abtrahlungen des Gegengewichts und kann die Empfangs- und Sendeleistung deutlich verbessern. Es müssen keine speziellen Ferrite sein. Einfache Klappferrite tun ihren Dienst. Je größer desto besser, jeder durchlauf verdoppelt die Wirkung.
+# Mantelwellensperre
+Eine Mantelwellensperre reduziert die vertikale Steuwirkung und unwerwünschte Abtrahlungen des Gegengewichts und kann die Empfangs- und Sendeleistung deutlich verbessern. Es müssen keine speziellen Ferrite sein. Einfache Klappferrite tun ihren Dienst. Je größer desto besser, jeder Durchlauf verdoppelt die Wirkung.
 
 <a name="Meshtenna"></a>
 # Variationen 
 
 | Offen mit Lackdraht| Gedämpft mit isolierten Klingeldraht und kurzen Gegengewicht|
 | --- | --- |
-| ![meshtenna](images/meshtenna.jpg) | Die Isolierung des Klingeldahtes bewirkt eine Verkürzung von 18mm gegenüber dem Lackdraht. <br /> ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
-
+| ![meshtenna](images/meshtenna.jpg) | Die Isolierung des Klingeldrahtes bewirkt eine Verkürzung von 18mm gegenüber dem Lackdraht. <br /> ![meshtenna-dumpded](images/meshtenna-gedaempft.jpg) |
 
 
 <a name="Anleitung & Tipps"></a>
 ## Maßhaltigkeit
 Wie in den Abbildungen zu sehen entspricht der Nachbau nicht hundertprozentig den Maßgaben. Sie funktioniert aber trotzdem wie sie soll. Es gibt für die Maßhaltigkeit also einen gewissen Spielraum.
-
 
 ![spule](images/spule.png)
 
@@ -35,12 +33,12 @@ In den Spulen schiebt sie sich zusammen und erzeugt eine hohe Spannung, die im N
 ![feinabstimmung](images/feinabstimmung.png)
 
 ## Kalibrierung mit dem NanoVNA
-Die Antenne sollte bis auf die zu kürzenden Enden vollständig fertig gestellt sein und in einer Umgebung montiert sein, welche den finalen Auftellort möglichst nahe kommt.
+Die Antenne sollte bis auf die zu kürzenden Enden vollständig fertig gestellt sein und in einer Umgebung montiert sein, welche den finalen Aufstellort möglichst nahe kommt.
 Das NanoVNA sollte direkt an die Antenne Angeschlossen werden. Ohne Kabel und ohne Mantelwellensperre.
-Wenndas NanoVNA direkt am Gerät kalibriert wurde sollte ein Electric Delay von -60 bis -90 Piko-Sekunden (1 - 1,5 cm) eingestellt werden, bis der Phasenwechsel mit dem niedrigsten SWR übereinstimmt.
+Wenn das NanoVNA direkt am Gerät kalibriert wurde sollte ein Electric Delay von -60 bis -90 Piko-Sekunden (1 - 1,5 cm) eingestellt werden, bis der Phasenwechsel mit dem niedrigsten SWR übereinstimmt.
 
 ## Grundrauschen
-Eine gut eingestellt, empfangsstarke Antenne hat logischerweise auch ein hohes Grundrauschen. Daher kann gerade im Datenverkehr eine weniger gut abgestimmte Antenne manchmal besser Leistung erziehlen als eine die alles hört. Ein kurzes Kabel mit einer Mantewellensperre kann in stark belasteter Umgebung wahre Wunder wirken.
+Eine gut eingestellt, empfangsstarke Antenne hat logischerweise auch ein hohes Grundrauschen. Daher kann gerade im Datenverkehr eine weniger gut abgestimmte Antenne manchmal besser Leistung erzielen als eine die alles hört. Ein kurzes Kabel mit einer Mantelwellensperre kann in stark belasteter Umgebung wahre Wunder wirken.
 
 ## Grobe Abstimmung durch abknippsen
 Durch das kürzen an einer Seite verschiebt sich der Speisepunkt in oder aus der Mitte, wodurch sich der Impedanz-Widerstand verändert. Die Antenne wird deshalb durch das kürzen an beiden Enden optimal eingestellt:
@@ -86,16 +84,27 @@ Die Buchse kann durch Anstriche mit Lack 70 oder PCB Lack Wetterfest gemacht wer
 
 Bei einem zusätzlichen übergestülpten PVC Rohr sollte eine dielektrische Verstimmung der Antenne um 20-30 MHz einkalkuliert werden. Eine genaue und stabile Abstimmung wird damit äußerst kompliziert bis unmöglich.
 
+## Nano VNA Screenshot
+![noanvna-screenshot](images/meshtenna-nanovna-screenshot.jpg)
 
+Optimales Messergebnis direkt an der Antenne, ohne Kabel oder Mantelwellensperre dazwischen. Obwohl das Messergebnis nach anbringen eines Kabels mit Mantelwellensperre für gewöhnlich schlechter ist und bei 1:1,1 bis 1:1,3 liegt, ist die Empfangs- und Sendeleistung deutlich besser. Grund dafür ist ein Speisepunkt, der nicht genau in der Mitte liegt und die dadurch verursachte Asymmetrie Mantelwellen erzeugt, die die Auswertung und Produktion des Signals LoRa Gerät empfindlich stören.
+Hier zeigt sich ein Nachteil der festen Bauweise, des festen Winkels am Speisepunkt, über den normalerweise die Impedanz eingestellt wird und nicht durch verschieben des Speisepunktes, was Mantelwellen verursachen kann. Die empfohlenen 45° als Standardwinkel entlarven sich hier als Notlösung. Wer eine bessere Leistung aus dieser Antenne herausholen möchte, kann dies durch einen verstellbaren Winkel am Speisepunkt erreichen. Die Messung mit dem NanoVNA sollte dann allerdings mit einem Kabel ohne Mantelwellensperre erfolgen. Durch Anfassen des Kabels in einem Abstand von 1/4 Lambda entfernt kann leicht geprüft werden, ob durch das anfassen gedämpfte Mantelwellen das Messergebnis verändern. 
 
+## Kalibrierung mit verstellbarem Winkel am Speisepunkt
+Eine Antenne mit verstellbarem Winkel am Speisepunkt und verstellbaren Speisepunkt durch flexible Längen des Strahlers und Gegengewichts ist wahrscheinlich die Königsklasse der Kalibrierung und ganz sicher nichts für Ungeduldige. Bei dieser hochflexiblen Bauweise ist es dringend empfohlen, die letzten 5-7 cm durch eine dickere Kupferleitung mit Schiebestücken zu versehen.
+
+# KI
+Ein nettes Begleiterli, das mit zusammengefassten (besser ergaunerten!) Hintergrundwissen punktet. Ob es geholfen hat? Eigentlich nicht. Hat es geholfen besser zu verstehen was man macht? Verstehen und Irritation halten sich eher die Waage. Der Leser dieser KI-Kommentare ist daher aufgefordert das ihm nützliche selbst herauszuziehen.
+
+Klug sein und viel wissen ist definitiv nicht das gleiche. In diesem Sinne ist das lesen dieser KI-Auswürfe auf eigene Gefahr...
 
 ## Claude 5.5 Kommentar:
 
 ### Frage
-Eine Halbwellen-Dipol Antenne hat in der Mitte einen hohen Strom und an den Enden eine hohe Spannung. Welcher Teil der Antenne strahlt die Energie in die Atmophäre stärker ab. Der hohe Strom oder die hohe Spannung?
+Eine Halbwellen-Dipol Antenne hat in der Mitte einen hohen Strom und an den Enden eine hohe Spannung. Welcher Teil der Antenne strahlt die Energie in die Atmosphäre stärker ab. Der hohe Strom oder die hohe Spannung?
 
 ### Antwort Claude
-Der hohe Strom – also die Mitte des Dipols – ist für die tatsächlich abgestrahlte Energie verantwortlich. Die hohe Spannung an den Enden erzeugt dagegen vor allem ein reaktives Nahfeld, das kaum zur fernfeld-abgestrahlten Sendeleistung beiträgt.
+Der hohe Strom – also die Mitte des Dipols – ist für die tatsächlich abgestrahlte Energie verantwortlich. Die hohe Spannung an den Enden erzeugt dagegen vor allem ein reaktives Nahfeld, das kaum zur Fernfeld-abgestrahlten Sendeleistung beiträgt.
 
 Warum das so ist
 Bei einer Halbwellen-Dipolantenne sind Strom- und Spannungsverteilung um 90° phasenverschoben zueinander verteilt:
@@ -104,7 +113,7 @@ Strom: sinusförmig, Maximum in der Mitte (Speisepunkt), Null an den Enden
 Spannung/Ladung: Maximum an den Enden, Null in der Mitte
 Für die Abstrahlung elektromagnetischer Wellen braucht es beschleunigte Ladungsträger – also einen sich zeitlich ändernden Strom, der ein zeitlich veränderliches Magnetfeld (H-Feld) erzeugt. Erst das Zusammenspiel aus E- und H-Feld im Fernfeld ergibt den Poynting-Vektor, der die tatsächlich abgestrahlte Leistung beschreibt (Fernfeldterme fallen mit 1/r). Diese Komponente ist direkt an den Stromfluss gekoppelt – deshalb strahlt der stromstarke Mittelteil den Großteil der Sendeleistung ab.
 
-Die hohe Spannung an den Enden erzeugt dagegen primär ein quasistatisches elektrisches Nahfeld (kapazitiver Charakter). Dieses Feld ist zwar im Nahbereich (wenige Zentimeter bis Dezimeter) stark messbar, fällt aber viel schneller ab (mit 1/r² bzw. 1/r³) und repräsentiert größtenteils reaktive, gespeicherte Energie, die zwischen Antenne und Feld hin- und herpendelt, statt tatsächlich als Welle davonzulaufen.
+Die hohe Spannung an den Enden erzeugt dagegen primär ein quasi-statisches elektrisches Nahfeld (kapazitiver Charakter). Dieses Feld ist zwar im Nahbereich (wenige Zentimeter bis Dezimeter) stark messbar, fällt aber viel schneller ab (mit 1/r² bzw. 1/r³) und repräsentiert größtenteils reaktive, gespeicherte Energie, die zwischen Antenne und Feld hin- und herpendelt, statt tatsächlich als Welle davonzulaufen.
 
 Bezug zu deinem Projekt
 Das passt genau zu der Beobachtung, die du selbst schon in der README dieses Projekts festgehalten hast [readme.md](README.md), Abschnitt „Nahfeld & Fernfeld Prüfung":
@@ -116,6 +125,5 @@ Das deckt sich mit der Theorie: Die geraden Drahtstücke (hoher Strom, v. a. um 
 Praktische Konsequenz für den Antennenbau
 Das erklärt auch, warum in deiner Anleitung der Speisepunkt (Stromance-Maximum) und die geraden Strahlerelemente so wichtig für Gewinn/Abstrahlung sind, während die Spulen eher für Resonanz-/Impedanzanpassung (SWR) sorgen, aber selbst kaum Nutzsignal abstrahlen – und warum Feuchtigkeit gerade in den Spulen (hohe Spannung, hohe Feldkonzentration) die Verstimmung stärker beeinflusst als in den geraden, stromführenden Abschnitten.
 
-
 ## Eine unendliche Geschichte mit Gemini
-[Hier nachzulesen](https://share.gemini.google/yeAgUepnFNww)
+[Hier nachzulesen](images/gemi-blubber-tenna.pdf)
